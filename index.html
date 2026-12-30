@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arriaga Landscaping LLC — Luxury Residential &amp; Commercial Landscaping in Miami, FL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Editorial Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Mark -->
+        <a href="#top" class="shrink-0 flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary text-on-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">park</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-surface leading-none" data-design-text-token="title-lg">Arriaga Landscaping LLC</span>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm" data-i18n="headerSubtitle">Miami, Florida</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg shrink-0">
+          <a href="#portfolio" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg" data-i18n="navPortfolio">Portfolio</a>
+          <a href="#services" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg" data-i18n="navServices">Services</a>
+          <a href="#why-us" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg" data-i18n="navWhyUs">Why Arriaga</a>
+          <a href="#estimate" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg" data-i18n="navEstimate">Free Estimate</a>
+        </nav>
+
+        <!-- Bilingual Badge, Toggle & Header CTAs -->
+        <div class="shrink-0 flex items-center gap-gutter-sm">
+          <!-- Hablamos Español Badge + EN/ES Toggle -->
+          <div class="flex items-center gap-gutter-xs rounded-full bg-surface-container-low border border-outline-variant px-gutter-sm py-gutter-xs">
+            <span class="hidden xl:inline-flex items-center gap-gutter-xs pl-gutter-xs font-label text-label-sm text-secondary" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">translate</span>
+              <span>Hablamos Español</span>
+            </span>
+            <div class="inline-flex items-center rounded-full bg-surface-container p-gutter-xs" role="group" aria-label="Language toggle">
+              <button
+                type="button"
+                id="lang-en"
+                onclick="setLanguage('en')"
+                aria-pressed="true"
+                class="rounded-full px-gutter-sm py-gutter-xs font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change"
+                data-design-text-token="label-sm"
+              >EN</button>
+              <button
+                type="button"
+                id="lang-es"
+                onclick="setLanguage('es')"
+                aria-pressed="false"
+                class="rounded-full px-gutter-sm py-gutter-xs font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"
+                data-design-text-token="label-sm"
+              >ES</button>
+            </div>
+          </div>
+
+          <!-- Click-to-call -->
+          <a
+            href="tel:+17862916180"
+            class="hidden md:inline-flex shrink-0 items-center gap-gutter-xs font-mono text-mono-md text-primary hover:text-primary-container transition-colors duration-state-change"
+            data-design-text-token="mono-md"
+          >
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            <span>(786) 291-6180</span>
+          </a>
+
+          <!-- Primary Header CTA -->
+          <a
+            href="#estimate"
+            data-component-id="button-primary"
+            data-component-type="button"
+            data-component-variant="primary"
+            class="shrink-0 inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary px-gutter-lg py-gutter-sm text-on-primary transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          >
+            <span class="font-label text-label-lg" data-design-text-token="label-lg" data-i18n="headerCta">Get a Free Estimate</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Full-Bleed Photographic Hero -->
+      <section class="relative overflow-hidden bg-primary text-on-primary">
+        <img
+          src="./images/hero_miami_estate.jpg"
+          alt="Luxury Miami estate front lawn with towering royal palms, St. Augustine turf, and coral stone walkway"
+          class="absolute inset-0 w-full h-full object-cover object-center"
+        >
+        <!-- Multi-stop scrim for crisp WCAG AA readability over bright South Florida foliage -->
+        <div class="absolute inset-0 bg-gradient-to-r from-scrim/85 via-scrim/60 to-scrim/30" aria-hidden="true"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg lg:px-gutter-2xl pt-section pb-gutter-2xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start rounded-full bg-primary-container px-gutter-md py-gutter-xs border border-on-primary-container/30">
+              <span class="material-symbols-outlined text-body-sm text-on-primary-container" aria-hidden="true">location_on</span>
+              <span class="font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm" data-i18n="heroBadge">Serving Miami-Dade Estates, HOAs &amp; Commercial Properties</span>
+            </div>
+
+            <h1
+              data-component-id="typography-display"
+              data-component-type="typography"
+              data-component-variant="display"
+              data-design-text-token="display-lg"
+              class="font-display text-display-lg-mobile md:text-display-lg text-on-primary text-balance"
+              data-i18n="heroHeadline"
+            >South Florida Landscapes, Crafted to Endure</h1>
+
+            <p
+              data-component-id="typography-body"
+              data-component-type="typography"
+              data-component-variant="body"
+              data-design-text-token="body-lg"
+              class="font-body text-body-lg text-inverse-on-surface max-w-prose text-pretty"
+              data-i18n="heroSubheadline"
+            >Family-owned in Miami for over a decade. Arriaga Landscaping LLC pairs architectural tropical garden design, lush St. Augustine lawns, and dependable commercial grounds care.</p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a
+                href="#estimate"
+                data-component-id="button-primary"
+                data-component-type="button"
+                data-component-variant="primary"
+                class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-secondary px-gutter-xl py-gutter-md text-on-secondary transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-primary"
+              >
+                <span class="font-label text-label-lg" data-design-text-token="label-lg" data-i18n="heroPrimaryCta">Get a Free Estimate</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a
+                href="tel:+17862916180"
+                data-component-id="button-with-icon"
+                data-component-type="button"
+                data-component-variant="with-icon"
+                class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-surface-container-lowest px-gutter-xl py-gutter-md text-primary transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-primary"
+              >
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                <span class="font-label text-label-lg tabular-nums" data-design-text-token="label-lg" data-i18n="heroCallCta">Call (786) 291-6180</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Trust Stats Bar -->
+          <div class="mt-gutter-2xl pt-gutter-xl border-t border-on-primary/20 grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary-container text-on-primary-container">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">workspace_premium</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-lg text-on-primary tabular-nums" data-design-text-token="title-lg" data-i18n="statYearsTitle">10+ Years in Miami</span>
+                <span class="font-body text-body-sm text-inverse-on-surface" data-design-text-token="body-sm" data-i18n="statYearsSub">Family-owned &amp; locally rooted</span>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary-container text-on-primary-container">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">verified_user</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-lg text-on-primary" data-design-text-token="title-lg" data-i18n="statLicensedTitle">Licensed &amp; Insured</span>
+                <span class="font-body text-body-sm text-inverse-on-surface" data-design-text-token="body-sm" data-i18n="statLicensedSub">Residential, HOA &amp; Commercial</span>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary-container text-on-primary-container">
+                <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-lg text-on-primary tabular-nums" data-design-text-token="title-lg" data-i18n="statRatingTitle">5-Star Rated</span>
+                <span class="font-body text-body-sm text-inverse-on-surface" data-design-text-token="body-sm" data-i18n="statRatingSub">Trusted across Miami-Dade</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visual Portfolio / Recent Miami Transformations -->
+      <section id="portfolio" class="py-section bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-2xl flex flex-col gap-gutter-2xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="max-w-2xl flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-lg text-secondary" data-design-text-token="label-lg" data-i18n="portfolioEyebrow">Recent Miami Transformations</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md" data-i18n="portfolioHeading">Signature Estates &amp; Commercial Grounds</h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md" data-i18n="portfolioLead">
+              From Coral Gables courtyards to West Kendall HOA boulevards, every property is shaped for South Florida sun, drainage, and architectural curb appeal.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+            <!-- Portfolio Card 1 -->
+            <a
+              href="#estimate"
+              data-component-id="card-interactive"
+              data-component-type="card"
+              data-component-variant="interactive"
+              class="group flex flex-col h-full overflow-hidden rounded-lg bg-surface-container-lowest border border-outline-variant transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              <div class="relative aspect-[4/3] overflow-hidden bg-surface-container">
+                <img
+                  src="./images/portfolio_tropical_garden.jpg"
+                  alt="Tropical Garden Design in Coral Gables with layered palms and limestone boulders"
+                  class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105"
+                >
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Coral Gables, FL</span>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md" data-i18n="port1Title">Tropical Garden Design</h3>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md" data-i18n="port1Desc">Layered canopy palms, bird of paradise, and native coral limestone borders designed for year-round color.</p>
+                </div>
+              </div>
+            </a>
+
+            <!-- Portfolio Card 2 -->
+            <a
+              href="#estimate"
+              data-component-id="card-interactive"
+              data-component-type="card"
+              data-component-variant="interactive"
+              class="group flex flex-col h-full overflow-hidden rounded-lg bg-surface-container-lowest border border-outline-variant transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              <div class="relative aspect-[4/3] overflow-hidden bg-surface-container">
+                <img
+                  src="./images/portfolio_poolside_pavers.jpg"
+                  alt="Poolside Palms and Travertine Pavers in Coconut Grove"
+                  class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105"
+                >
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Coconut Grove, FL</span>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md" data-i18n="port2Title">Poolside Palms &amp; Pavers</h3>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md" data-i18n="port2Desc">Large-format travertine stone decking paired with clean turf ribbons and swaying coconut palms.</p>
+                </div>
+              </div>
+            </a>
+
+            <!-- Portfolio Card 3 -->
+            <a
+              href="#estimate"
+              data-component-id="card-interactive"
+              data-component-type="card"
+              data-component-variant="interactive"
+              class="group flex flex-col h-full overflow-hidden rounded-lg bg-surface-container-lowest border border-outline-variant transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              <div class="relative aspect-[4/3] overflow-hidden bg-surface-container">
+                <img
+                  src="./images/portfolio_commercial_hoa.jpg"
+                  alt="Commercial and HOA Grounds with symmetrical royal palms in Kendall"
+                  class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105"
+                >
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Kendall &amp; Doral, FL</span>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md" data-i18n="port3Title">Commercial &amp; HOA Grounds</h3>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md" data-i18n="port3Desc">Symmetrical royal palm avenues, sculpted perimeter hedges, and immaculate entryways maintained weekly.</p>
+                </div>
+              </div>
+            </a>
+
+            <!-- Portfolio Card 4 -->
+            <a
+              href="#estimate"
+              data-component-id="card-interactive"
+              data-component-type="card"
+              data-component-variant="interactive"
+              class="group flex flex-col h-full overflow-hidden rounded-lg bg-surface-container-lowest border border-outline-variant transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              <div class="relative aspect-[4/3] overflow-hidden bg-surface-container">
+                <img
+                  src="./images/portfolio_outdoor_lighting.jpg"
+                  alt="Custom Outdoor Lighting and Hardscaping at twilight in Pinecrest"
+                  class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105"
+                >
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Pinecrest, FL</span>
+                  <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md" data-i18n="port4Title">Custom Outdoor Lighting &amp; Hardscaping</h3>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md" data-i18n="port4Desc">Warm architectural palm uplighting, coral stone seating walls, and evening patio ambiance built for Miami nights.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Showcase -->
+      <section id="services" class="py-section bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-2xl flex flex-col gap-gutter-2xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-lg text-secondary" data-design-text-token="label-lg" data-i18n="servicesEyebrow">Full-Service Grounds Care</span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md" data-i18n="servicesHeading">Tailored Services for Miami Properties</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+            <!-- Service 1 -->
+            <article
+              data-component-id="card-action"
+              data-component-type="card"
+              data-component-variant="action"
+              class="flex flex-col h-full overflow-hidden rounded-lg bg-surface-container-lowest border border-outline-variant"
+            >
+              <div class="aspect-[3/2] overflow-hidden bg-surface-container">
+                <img
+                  src="./images/service_design_sod.jpg"
+                  alt="Freshly installed St. Augustine sod lawn and tropical flower beds"
+                  class="w-full h-full object-cover"
+                >
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface-container-low text-primary">
+                      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">landscape</span>
+                    </span>
+                    <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md" data-i18n="svc1Title">Landscape Design &amp; Sod Installation</h3>
+                  </div>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md" data-i18n="svc1Desc">Complete soil grading, lush St. Augustine Floratam sod installation, and custom tropical plant palettes selected for Miami sun and salt tolerance.</p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline-variant">
+                  <a href="#estimate" onclick="preselectService('Landscape Design & Sod Installation')" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" data-i18n="svcCta">Request Estimate</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Service 2 -->
+            <article
+              data-component-id="card-action"
+              data-component-type="card"
+              data-component-variant="action"
+              class="flex flex-col h-full overflow-hidden rounded-lg bg-surface-container-lowest border border-outline-variant"
+            >
+              <div class="aspect-[3/2] overflow-hidden bg-surface-container">
+                <img
+                  src="./images/service_lawn_maintenance.jpg"
+                  alt="Crisp striped St. Augustine lawn and sculpted hedges"
+                  class="w-full h-full object-cover"
+                >
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface-container-low text-primary">
+                      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">grass</span>
+                    </span>
+                    <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md" data-i18n="svc2Title">Weekly &amp; Bi-Weekly Lawn Maintenance</h3>
+                  </div>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md" data-i18n="svc2Desc">Reliable scheduled mowing, razor-sharp edging, hedge sculpting, weed control, and seasonal fertilization that keeps estates spotless.</p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline-variant">
+                  <a href="#estimate" onclick="preselectService('Weekly & Bi-Weekly Lawn Maintenance')" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" data-i18n="svcCta">Request Estimate</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Service 3 -->
+            <article
+              data-component-id="card-action"
+              data-component-type="card"
+              data-component-variant="action"
+              class="flex flex-col h-full overflow-hidden rounded-lg bg-surface-container-lowest border border-outline-variant"
+            >
+              <div class="aspect-[3/2] overflow-hidden bg-surface-container">
+                <img
+                  src="./images/service_palm_trimming.jpg"
+                  alt="Healthy trimmed royal palms against clear Miami sky"
+                  class="w-full h-full object-cover"
+                >
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface-container-low text-primary">
+                      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">park</span>
+                    </span>
+                    <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md" data-i18n="svc3Title">Palm &amp; Tree Trimming &amp; Storm Cleanup</h3>
+                  </div>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md" data-i18n="svc3Desc">Precision pruning for Royal, Coconut, and Foxtail palms, hurricane canopy thinning, and rapid post-storm debris removal.</p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline-variant">
+                  <a href="#estimate" onclick="preselectService('Palm & Tree Trimming & Storm Cleanup')" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" data-i18n="svcCta">Request Estimate</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Service 4 -->
+            <article
+              data-component-id="card-action"
+              data-component-type="card"
+              data-component-variant="action"
+              class="flex flex-col h-full overflow-hidden rounded-lg bg-surface-container-lowest border border-outline-variant"
+            >
+              <div class="aspect-[3/2] overflow-hidden bg-surface-container">
+                <img
+                  src="./images/portfolio_commercial_hoa.jpg"
+                  alt="Upscale Miami HOA and commercial property grounds"
+                  class="w-full h-full object-cover"
+                >
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface-container-low text-primary">
+                      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">apartment</span>
+                    </span>
+                    <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md" data-i18n="svc4Title">Commercial &amp; HOA Property Care</h3>
+                  </div>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md" data-i18n="svc4Desc">Dedicated bilingual crews, uniformed arrival, and proactive grounds inspections for Miami condominiums, HOAs, and retail plazas.</p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline-variant">
+                  <a href="#estimate" onclick="preselectService('Commercial & HOA Property Care')" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" data-i18n="svcCta">Request Estimate</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Miami Homeowners Choose Us -->
+      <section id="why-us" class="py-section bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-2xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-center">
+          <!-- Left Visual Craftsmanship Column -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="relative rounded-xl overflow-hidden border border-outline-variant bg-surface-container">
+              <img
+                src="./images/craftsmanship_detail.jpg"
+                alt="Precision-laid Miami travertine pavers meeting lush tropical foliage"
+                class="w-full aspect-[4/3] object-cover"
+              >
+              <div class="p-gutter-lg bg-primary text-on-primary flex items-center justify-between gap-gutter-md">
+                <div>
+                  <span class="font-label text-label-sm text-on-primary-container block" data-design-text-token="label-sm" data-i18n="craftTag">Family-Owned Craftsmanship</span>
+                  <span class="font-headline text-headline-md text-on-primary" data-design-text-token="headline-md" data-i18n="craftTitle">10+ Years Serving Miami</span>
+                </div>
+                <span class="material-symbols-outlined text-display-md text-on-primary-container" aria-hidden="true">eco</span>
+              </div>
+            </div>
+
+            <!-- Craftsmanship Highlights -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="p-gutter-md rounded-lg bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">schedule</span>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md" data-i18n="pillar1Title">Same-Day Estimates</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm" data-i18n="pillar1Desc">Prompt on-site walkthroughs with clear, itemized proposals.</p>
+              </div>
+              <div class="p-gutter-md rounded-lg bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">water_drop</span>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md" data-i18n="pillar2Title">Florida Soil Experts</h3>
+                <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm" data-i18n="pillar2Desc">Proper drainage, limestone grading, and St. Augustine care.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Narrative & Testimonials Column -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-lg text-secondary" data-design-text-token="label-lg" data-i18n="whyEyebrow">Why Miami Homeowners Choose Us</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md" data-i18n="whyHeading">An Immediate Upgrade in Reliability &amp; Curb Appeal</h2>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg" data-i18n="whyBody">
+                Most local crews rush through a property in fifteen minutes. Our family-led team treats every estate and HOA community as a long-term architectural investment—showing up on schedule, communicating in English or Spanish, and leaving every walkway spotless.
+              </p>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+              <article
+                data-component-id="card-elevated"
+                data-component-type="card"
+                data-component-variant="elevated"
+                class="flex flex-col justify-between rounded-lg bg-surface-container-lowest border border-outline-variant p-gutter-lg gap-gutter-md"
+              >
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-xs text-secondary" aria-label="5 out of 5 stars">
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  </div>
+                  <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md" data-i18n="test1Quote">
+                    "Arriaga transformed our entire Coral Gables backyard with new St. Augustine sod, royal palms, and travertine pavers. They show up every Thursday like clockwork."
+                  </p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline-variant">
+                  <span class="font-title text-title-md text-on-surface block" data-design-text-token="title-md">Elena Morales</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Homeowner — Coral Gables</span>
+                </footer>
+              </article>
+
+              <article
+                data-component-id="card-elevated"
+                data-component-type="card"
+                data-component-variant="elevated"
+                class="flex flex-col justify-between rounded-lg bg-surface-container-lowest border border-outline-variant p-gutter-lg gap-gutter-md"
+              >
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-xs text-secondary" aria-label="5 out of 5 stars">
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  </div>
+                  <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md" data-i18n="test2Quote">
+                    "Switching our 48-unit HOA to Arriaga Landscaping was the best board decision we made this year. Clean palm trimming, zero missed weeks, and great bilingual communication."
+                  </p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline-variant">
+                  <span class="font-title text-title-md text-on-surface block" data-design-text-token="title-md">Marcus Vance</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">HOA Board President — West Kendall</span>
+                </footer>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Free Estimate Request Section + Direct Contact Card -->
+      <section id="estimate" class="py-section bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-2xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+
+            <!-- Direct Contact Card -->
+            <aside class="lg:col-span-5 rounded-xl bg-primary text-on-primary p-gutter-xl lg:p-gutter-2xl flex flex-col justify-between gap-gutter-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="inline-flex items-center gap-gutter-xs self-start rounded-full bg-primary-container px-gutter-md py-gutter-xs font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">translate</span>
+                  <span>Hablamos Español</span>
+                </span>
+                <h2 class="font-display text-display-md-mobile md:text-display-md text-on-primary text-balance" data-design-text-token="display-md" data-i18n="contactHeading">Request Your Free On-Site Estimate</h2>
+                <p class="font-body text-body-md text-inverse-on-surface text-pretty" data-design-text-token="body-md" data-i18n="contactLead">
+                  Speak directly with our family team for residential estates, HOA contracts, or emergency palm &amp; storm cleanup across Miami-Dade.
+                </p>
+              </div>
+
+              <div class="flex flex-col gap-gutter-lg pt-gutter-lg border-t border-on-primary/20">
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-title-lg text-on-primary-container" aria-hidden="true">call</span>
+                  <div>
+                    <span class="font-label text-label-sm text-on-primary-container block" data-design-text-token="label-sm" data-i18n="contactPhoneLabel">Direct Phone</span>
+                    <a href="tel:+17862916180" class="font-mono text-title-lg text-on-primary hover:underline tabular-nums" data-design-text-token="title-lg">(786) 291-6180</a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-title-lg text-on-primary-container" aria-hidden="true">mail</span>
+                  <div>
+                    <span class="font-label text-label-sm text-on-primary-container block" data-design-text-token="label-sm" data-i18n="contactEmailLabel">Email</span>
+                    <a href="mailto:arriagaslandscaping@gmail.com" class="font-body text-body-md text-on-primary hover:underline break-all" data-design-text-token="body-md">arriagaslandscaping@gmail.com</a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-title-lg text-on-primary-container" aria-hidden="true">location_on</span>
+                  <div>
+                    <span class="font-label text-label-sm text-on-primary-container block" data-design-text-token="label-sm" data-i18n="contactLocationLabel">Miami Headquarters</span>
+                    <span class="font-body text-body-md text-on-primary" data-design-text-token="body-md">10520 SW 41st Terrace, Miami, FL</span>
+                  </div>
+                </div>
+              </div>
+            </aside>
+
+            <!-- Estimate Request Form -->
+            <div class="lg:col-span-7 rounded-xl bg-surface-container-lowest border border-outline-variant p-gutter-xl lg:p-gutter-2xl flex flex-col justify-center">
+              <form id="estimate-form" onsubmit="handleEstimateSubmit(event)" class="flex flex-col gap-gutter-lg">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg" data-i18n="formTitle">Tell Us About Your Property</h3>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md" data-i18n="formSubtitle">We respond the same day to schedule your walkthrough.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                  <!-- Name -->
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg" data-i18n="labelName">Name</span>
+                    <input
+                      type="text"
+                      id="field-name"
+                      name="name"
+                      required
+                      placeholder="Carlos Rodriguez"
+                      class="w-full rounded-DEFAULT border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                    >
+                  </label>
+
+                  <!-- Phone -->
+                  <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg" data-i18n="labelPhone">Phone</span>
+                    <div class="relative flex items-center">
+                      <span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-md" aria-hidden="true">call</span>
+                      <input
+                        type="tel"
+                        id="field-phone"
+                        name="phone"
+                        required
+                        placeholder="(786) 555-0192"
+                        inputmode="tel"
+                        class="w-full rounded-DEFAULT border border-outline-variant bg-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                      >
+                    </div>
+                  </label>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                  <!-- Service Needed -->
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg" data-i18n="labelService">Service Needed</span>
+                    <select
+                      id="field-service"
+                      name="service"
+                      required
+                      class="w-full rounded-DEFAULT border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                    >
+                      <option value="Landscape Design & Sod Installation">Landscape Design &amp; Sod Installation</option>
+                      <option value="Weekly & Bi-Weekly Lawn Maintenance">Weekly &amp; Bi-Weekly Lawn Maintenance</option>
+                      <option value="Palm & Tree Trimming & Storm Cleanup">Palm &amp; Tree Trimming &amp; Storm Cleanup</option>
+                      <option value="Commercial & HOA Property Care">Commercial &amp; HOA Property Care</option>
+                      <option value="Custom Outdoor Lighting & Hardscaping">Custom Outdoor Lighting &amp; Hardscaping</option>
+                    </select>
+                  </label>
+
+                  <!-- Property Type -->
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg" data-i18n="labelProperty">Property Type</span>
+                    <select
+                      id="field-property"
+                      name="property"
+                      required
+                      class="w-full rounded-DEFAULT border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                    >
+                      <option value="Residential Home">Residential Home</option>
+                      <option value="Luxury Estate">Luxury Estate</option>
+                      <option value="HOA Community">HOA Community</option>
+                      <option value="Commercial Property">Commercial Property</option>
+                    </select>
+                  </label>
+                </div>
+
+                <div class="pt-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+                  <button
+                    type="submit"
+                    data-component-id="button-primary"
+                    data-component-type="button"
+                    data-component-variant="primary"
+                    class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary px-gutter-xl py-gutter-md text-on-primary transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                  >
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg" data-i18n="submitCta">Get a Free Estimate</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm" data-i18n="formNote">No obligation. Licensed &amp; insured in Miami-Dade.</span>
+                </div>
+
+                <!-- Inline Confirmation Message -->
+                <div id="estimate-confirmation" hidden class="rounded-md bg-surface-container-low border border-primary p-gutter-md flex items-center gap-gutter-sm text-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+                  <p class="font-body text-body-md" data-design-text-token="body-md" data-i18n="formSuccess">Thank you! Our Miami team received your request and will call you shortly.</p>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Clean Editorial Footer -->
+    <footer class="bg-primary text-on-primary border-t border-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-2xl py-gutter-2xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-start">
+          <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-primary-container text-on-primary-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">park</span>
+              </span>
+              <span class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Arriaga Landscaping LLC</span>
+            </div>
+            <p class="font-body text-body-sm text-inverse-on-surface max-w-sm" data-design-text-token="body-sm" data-i18n="footerTagline">
+              Family-owned residential and commercial landscape architecture, St. Augustine sod installation, and grounds maintenance in Miami, Florida.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm" data-i18n="footerNavTitle">Navigation</span>
+            <a href="#portfolio" class="font-body text-body-sm text-inverse-on-surface hover:text-on-primary" data-design-text-token="body-sm" data-i18n="navPortfolio">Portfolio</a>
+            <a href="#services" class="font-body text-body-sm text-inverse-on-surface hover:text-on-primary" data-design-text-token="body-sm" data-i18n="navServices">Services</a>
+            <a href="#why-us" class="font-body text-body-sm text-inverse-on-surface hover:text-on-primary" data-design-text-token="body-sm" data-i18n="navWhyUs">Why Arriaga</a>
+            <a href="#estimate" class="font-body text-body-sm text-inverse-on-surface hover:text-on-primary" data-design-text-token="body-sm" data-i18n="navEstimate">Free Estimate</a>
+          </div>
+
+          <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm" data-i18n="footerContactTitle">Contact</span>
+            <span class="font-body text-body-sm text-inverse-on-surface" data-design-text-token="body-sm">10520 SW 41st Terrace, Miami, FL</span>
+            <a href="tel:+17862916180" class="font-mono text-body-sm text-inverse-on-surface hover:text-on-primary tabular-nums" data-design-text-token="body-sm">(786) 291-6180</a>
+            <a href="mailto:arriagaslandscaping@gmail.com" class="font-body text-body-sm text-inverse-on-surface hover:text-on-primary" data-design-text-token="body-sm">arriagaslandscaping@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-on-primary/15 flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-sm text-inverse-on-surface" data-design-text-token="body-sm">&copy; 2026 Arriaga Landscaping LLC. All rights reserved.</span>
+          <span class="font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm">Hablamos Español &bull; Miami-Dade County, FL</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const translations = {
+      en: {
+        headerSubtitle: "Miami, Florida",
+        navPortfolio: "Portfolio",
+        navServices: "Services",
+        navWhyUs: "Why Arriaga",
+        navEstimate: "Free Estimate",
+        headerCta: "Get a Free Estimate",
+        heroBadge: "Serving Miami-Dade Estates, HOAs & Commercial Properties",
+        heroHeadline: "South Florida Landscapes, Crafted to Endure",
+        heroSubheadline: "Family-owned in Miami for over a decade. Arriaga Landscaping LLC pairs architectural tropical garden design, lush St. Augustine lawns, and dependable commercial grounds care.",
+        heroPrimaryCta: "Get a Free Estimate",
+        heroCallCta: "Call (786) 291-6180",
+        statYearsTitle: "10+ Years in Miami",
+        statYearsSub: "Family-owned & locally rooted",
+        statLicensedTitle: "Licensed & Insured",
+        statLicensedSub: "Residential, HOA & Commercial",
+        statRatingTitle: "5-Star Rated",
+        statRatingSub: "Trusted across Miami-Dade",
+        portfolioEyebrow: "Recent Miami Transformations",
+        portfolioHeading: "Signature Estates & Commercial Grounds",
+        portfolioLead: "From Coral Gables courtyards to West Kendall HOA boulevards, every property is shaped for South Florida sun, drainage, and architectural curb appeal.",
+        port1Title: "Tropical Garden Design",
+        port1Desc: "Layered canopy palms, bird of paradise, and native coral limestone borders designed for year-round color.",
+        port2Title: "Poolside Palms & Pavers",
+        port2Desc: "Large-format travertine stone decking paired with clean turf ribbons and swaying coconut palms.",
+        port3Title: "Commercial & HOA Grounds",
+        port3Desc: "Symmetrical royal palm avenues, sculpted perimeter hedges, and immaculate entryways maintained weekly.",
+        port4Title: "Custom Outdoor Lighting & Hardscaping",
+        port4Desc: "Warm architectural palm uplighting, coral stone seating walls, and evening patio ambiance built for Miami nights.",
+        servicesEyebrow: "Full-Service Grounds Care",
+        servicesHeading: "Tailored Services for Miami Properties",
+        svc1Title: "Landscape Design & Sod Installation",
+        svc1Desc: "Complete soil grading, lush St. Augustine Floratam sod installation, and custom tropical plant palettes selected for Miami sun and salt tolerance.",
+        svc2Title: "Weekly & Bi-Weekly Lawn Maintenance",
+        svc2Desc: "Reliable scheduled mowing, razor-sharp edging, hedge sculpting, weed control, and seasonal fertilization that keeps estates spotless.",
+        svc3Title: "Palm & Tree Trimming & Storm Cleanup",
+        svc3Desc: "Precision pruning for Royal, Coconut, and Foxtail palms, hurricane canopy thinning, and rapid post-storm debris removal.",
+        svc4Title: "Commercial & HOA Property Care",
+        svc4Desc: "Dedicated bilingual crews, uniformed arrival, and proactive grounds inspections for Miami condominiums, HOAs, and retail plazas.",
+        svcCta: "Request Estimate",
+        craftTag: "Family-Owned Craftsmanship",
+        craftTitle: "10+ Years Serving Miami",
+        pillar1Title: "Same-Day Estimates",
+        pillar1Desc: "Prompt on-site walkthroughs with clear, itemized proposals.",
+        pillar2Title: "South Florida Soil Experts",
+        pillar2Desc: "Proper drainage, limestone grading, and St. Augustine care.",
+        whyEyebrow: "Why Miami Homeowners Choose Us",
+        whyHeading: "An Immediate Upgrade in Reliability & Curb Appeal",
+        whyBody: "Most local crews rush through a property in fifteen minutes. Our family-led team treats every estate and HOA community as a long-term architectural investment—showing up on schedule, communicating in English or Spanish, and leaving every walkway spotless.",
+        contactHeading: "Request Your Free On-Site Estimate",
+        contactLead: "Speak directly with our family team for residential estates, HOA contracts, or emergency palm & storm cleanup across Miami-Dade.",
+        contactPhoneLabel: "Direct Phone",
+        contactEmailLabel: "Email",
+        contactLocationLabel: "Miami Headquarters",
+        formTitle: "Tell Us About Your Property",
+        formSubtitle: "We respond the same day to schedule your walkthrough.",
+        labelName: "Name",
+        labelPhone: "Phone",
+        labelService: "Service Needed",
+        labelProperty: "Property Type",
+        submitCta: "Get a Free Estimate",
+        formNote: "No obligation. Licensed & insured in Miami-Dade.",
+        formSuccess: "Thank you! Our Miami team received your request and will call you shortly.",
+        footerTagline: "Family-owned residential and commercial landscape architecture, St. Augustine sod installation, and grounds maintenance in Miami, Florida.",
+        footerNavTitle: "Navigation",
+        footerContactTitle: "Contact"
+      },
+      es: {
+        headerSubtitle: "Miami, Florida",
+        navPortfolio: "Portafolio",
+        navServices: "Servicios",
+        navWhyUs: "Por Qué Elegirnos",
+        navEstimate: "Estimado Gratis",
+        headerCta: "Pedir Estimado Gratis",
+        heroBadge: "Sirviendo Residencias, HOAs y Propiedades Comerciales en Miami-Dade",
+        heroHeadline: "Paisajes del Sur de Florida, Diseñados para Perdurar",
+        heroSubheadline: "Empresa familiar en Miami por más de una década. Arriaga Landscaping LLC combina diseño tropical arquitectónico, césped St. Augustine y mantenimiento confiable.",
+        heroPrimaryCta: "Pedir Estimado Gratis",
+        heroCallCta: "Llamar (786) 291-6180",
+        statYearsTitle: "10+ Años en Miami",
+        statYearsSub: "Empresa familiar y local",
+        statLicensedTitle: "Licenciados y Asegurados",
+        statLicensedSub: "Residencial, HOA y Comercial",
+        statRatingTitle: "Calificación 5 Estrellas",
+        statRatingSub: "Confianza en todo Miami-Dade",
+        portfolioEyebrow: "Transformaciones Recientes en Miami",
+        portfolioHeading: "Residencias y Áreas Comerciales",
+        portfolioLead: "Desde patios en Coral Gables hasta bulevares de HOA en Kendall, cada propiedad se diseña para el sol, el drenaje y el valor arquitectónico del sur de Florida.",
+        port1Title: "Diseño de Jardines Tropicales",
+        port1Desc: "Palmas en capas, aves del paraíso y bordes de piedra caliza diseñados para lucir todo el año.",
+        port2Title: "Palmas y Pavers junto a la Piscina",
+        port2Desc: "Pisos de travertino de gran formato combinados con césped impecable y palmas cocoteras.",
+        port3Title: "Áreas Comerciales y HOA",
+        port3Desc: "Avenidas de palmas reales, setos esculpidos y entradas impecables con mantenimiento semanal.",
+        port4Title: "Iluminación Exterior y Hardscaping",
+        port4Desc: "Iluminación arquitectónica de palmas, muros de piedra coralina y patios pensados para las noches de Miami.",
+        servicesEyebrow: "Cuidado Integral de Áreas Verdes",
+        servicesHeading: "Servicios a la Medida para Miami",
+        svc1Title: "Diseño Paisajístico e Instalación de Césped",
+        svc1Desc: "Nivelación de terreno, instalación de césped St. Augustine Floratam y paletas tropicales resistentes al sol de Miami.",
+        svc2Title: "Mantenimiento Semanal y Quincenal",
+        svc2Desc: "Corte puntual, perfilado preciso, poda de setos, control de maleza y fertilización estacional.",
+        svc3Title: "Poda de Palmas y Limpieza de Tormentas",
+        svc3Desc: "Poda especializada de palmas Reales y Cocoteras, preparación para huracanes y retiro rápido de escombros.",
+        svc4Title: "Cuidado Comercial y de HOAs",
+        svc4Desc: "Equipos bilingües dedicados, puntualidad garantizada e inspecciones proactivas para condominios y plazas.",
+        svcCta: "Solicitar Estimado",
+        craftTag: "Oficio Familiar",
+        craftTitle: "10+ Años Sirviendo a Miami",
+        pillar1Title: "Estimados el Mismo Día",
+        pillar1Desc: "Visitas puntuales en sitio con propuestas claras y detalladas.",
+        pillar2Title: "Expertos en Suelo de Florida",
+        pillar2Desc: "Drenaje adecuado, nivelación y cuidado experto de St. Augustine.",
+        whyEyebrow: "Por Qué Nos Eligen en Miami",
+        whyHeading: "Una Mejora Inmediata en Confianza y Presencia",
+        whyBody: "La mayoría de los equipos locales terminan con prisa en quince minutos. Nuestro equipo familiar cuida cada residencia y comunidad HOA como una inversión a largo plazo, cumpliendo horarios y comunicándose en inglés o español.",
+        contactHeading: "Solicite su Estimado Gratis en Sitio",
+        contactLead: "Hable directamente con nuestro equipo familiar para residencias, contratos HOA o poda de palmas en Miami-Dade.",
+        contactPhoneLabel: "Teléfono Directo",
+        contactEmailLabel: "Correo Electrónico",
+        contactLocationLabel: "Sede en Miami",
+        formTitle: "Cuéntenos sobre su Propiedad",
+        formSubtitle: "Respondemos el mismo día para coordinar su visita.",
+        labelName: "Nombre",
+        labelPhone: "Teléfono",
+        labelService: "Servicio Requerido",
+        labelProperty: "Tipo de Propiedad",
+        submitCta: "Pedir Estimado Gratis",
+        formNote: "Sin compromiso. Licenciados y asegurados en Miami-Dade.",
+        formSuccess: "¡Gracias! Nuestro equipo en Miami recibió su solicitud y le llamará pronto.",
+        footerTagline: "Empresa familiar de diseño paisajístico residencial y comercial, instalación de césped St. Augustine y mantenimiento en Miami, Florida.",
+        footerNavTitle: "Navegación",
+        footerContactTitle: "Contacto"
+      }
+    };
+
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      const dict = translations[lang] || translations.en;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+
+      const enBtn = document.getElementById('lang-en');
+      const esBtn = document.getElementById('lang-es');
+      if (lang === 'es') {
+        esBtn.setAttribute('aria-pressed', 'true');
+        esBtn.className = 'rounded-full px-gutter-sm py-gutter-xs font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change';
+        enBtn.setAttribute('aria-pressed', 'false');
+        enBtn.className = 'rounded-full px-gutter-sm py-gutter-xs font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change';
+      } else {
+        enBtn.setAttribute('aria-pressed', 'true');
+        enBtn.className = 'rounded-full px-gutter-sm py-gutter-xs font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change';
+        esBtn.setAttribute('aria-pressed', 'false');
+        esBtn.className = 'rounded-full px-gutter-sm py-gutter-xs font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change';
+      }
+    }
+
+    function preselectService(serviceName) {
+      const select = document.getElementById('field-service');
+      if (select) {
+        select.value = serviceName;
+      }
+    }
+
+    function handleEstimateSubmit(event) {
+      event.preventDefault();
+      const confirmation = document.getElementById('estimate-confirmation');
+      if (confirmation) {
+        confirmation.hidden = false;
+      }
+    }
+  </script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  .reveal-on-scroll { opacity: 0; transform: translateY(24px); transition: opacity 0.7s cubic-bezier(0.22,1,0.36,1), transform 0.7s cubic-bezier(0.22,1,0.36,1); }
+  .reveal-on-scroll.is-visible { opacity: 1; transform: translateY(0); }
+  img { transition: transform 0.6s cubic-bezier(0.22,1,0.36,1); }
+</style>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const sections = document.querySelectorAll('section');
+    sections.forEach((s, i) => { if (i > 0) s.classList.add('reveal-on-scroll'); });
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-visible'); obs.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.reveal-on-scroll').forEach((el) => obs.observe(el));
+  });
+</script>
+
+</body>
+</html>
