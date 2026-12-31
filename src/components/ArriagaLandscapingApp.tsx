@@ -761,7 +761,7 @@ export default function ArriagaLandscapingApp() {
                 </div>
 
                 {/* Verified Contact Strip */}
-                <div className="mt-10 grid gap-4 border-t border-limestone-200/15 pt-7 sm:grid-cols-3">
+                <div className="mt-10 flex flex-wrap gap-x-8 gap-y-4 border-t border-limestone-200/15 pt-7">
                   <div>
                     <p className="text-[11px] font-semibold tracking-[0.16em] text-brass-500 uppercase">
                       {t.hero.addressLabel}
@@ -774,7 +774,7 @@ export default function ArriagaLandscapingApp() {
                     </p>
                     <a
                       href="tel:+17862916180"
-                      className="mt-1 inline-block text-sm font-medium text-limestone-100 underline decoration-brass-500/50 underline-offset-4 hover:text-white"
+                      className="mt-1 inline-block whitespace-nowrap text-sm font-medium text-limestone-100 underline decoration-brass-500/50 underline-offset-4 hover:text-white"
                     >
                       (786) 291-6180
                     </a>
@@ -785,7 +785,7 @@ export default function ArriagaLandscapingApp() {
                     </p>
                     <a
                       href="mailto:arriagaslandscaping@gmail.com"
-                      className="mt-1 inline-block break-all text-sm text-limestone-100 underline decoration-brass-500/50 underline-offset-4 hover:text-white"
+                      className="mt-1 inline-block text-sm text-limestone-100 underline decoration-brass-500/50 underline-offset-4 hover:text-white"
                     >
                       arriagaslandscaping@gmail.com
                     </a>
@@ -1005,7 +1005,7 @@ export default function ArriagaLandscapingApp() {
                         {t.estimator.areaLabel}
                       </label>
                       <span className="font-display text-2xl font-semibold text-botanical-950">
-                        <NumberFlow value={areaSqFt} />{' '}
+                        <NumberFlow locales="en-US" value={areaSqFt} />{' '}
                         <span className="font-sans text-xs font-medium text-ink-600">
                           {t.estimator.areaUnit}
                         </span>
@@ -1103,7 +1103,7 @@ export default function ArriagaLandscapingApp() {
                       {t.estimator.plans[planType]}
                     </p>
                     <p className="mt-1 text-sm text-limestone-200/75">
-                      {t.estimator.properties[propertyType]} · {areaSqFt.toLocaleString()} {t.estimator.areaUnit}
+                      {t.estimator.properties[propertyType]} · {areaSqFt.toLocaleString('en-US')} {t.estimator.areaUnit}
                     </p>
 
                     <div className="mt-8 grid grid-cols-2 gap-4">
@@ -1114,7 +1114,7 @@ export default function ArriagaLandscapingApp() {
                         </div>
                         <div className="mt-2 flex items-baseline gap-1.5">
                           <span className="font-display text-3xl font-semibold text-limestone-50">
-                            <NumberFlow value={estimate.visits} />
+                            <NumberFlow locales="en-US" value={estimate.visits} />
                           </span>
                           <span className="text-xs text-limestone-200/70">
                             {estimate.isRecurring ? t.estimator.visitsPerMonth : t.estimator.visitsProject}
@@ -1129,7 +1129,7 @@ export default function ArriagaLandscapingApp() {
                         </div>
                         <div className="mt-2 flex items-baseline gap-1.5">
                           <span className="font-display text-3xl font-semibold text-limestone-50">
-                            <NumberFlow value={estimate.crewHours} format={{ maximumFractionDigits: 1 }} />
+                            <NumberFlow locales="en-US" value={estimate.crewHours} format={{ maximumFractionDigits: 1 }} />
                           </span>
                           <span className="text-xs text-limestone-200/70">{t.estimator.hoursUnit}</span>
                         </div>
@@ -1143,6 +1143,7 @@ export default function ArriagaLandscapingApp() {
                       <div className="mt-2 flex flex-wrap items-baseline gap-2">
                         <span className="font-display text-4xl font-semibold text-limestone-50 sm:text-5xl">
                           <NumberFlow
+                            locales="en-US"
                             value={estimate.low}
                             format={{ style: 'currency', currency: 'USD', maximumFractionDigits: 0 }}
                           />
@@ -1150,6 +1151,7 @@ export default function ArriagaLandscapingApp() {
                         <span className="font-display text-2xl text-brass-500">–</span>
                         <span className="font-display text-4xl font-semibold text-limestone-50 sm:text-5xl">
                           <NumberFlow
+                            locales="en-US"
                             value={estimate.high}
                             format={{ style: 'currency', currency: 'USD', maximumFractionDigits: 0 }}
                           />
@@ -1494,7 +1496,7 @@ export default function ArriagaLandscapingApp() {
             <div className="text-xs leading-relaxed md:text-right">
               <p>10520 SW 41st Terrace, Miami, FL · (786) 291-6180</p>
               <p className="mt-1 text-brass-500">{t.footer.bilingual}</p>
-              <p className="mt-1 text-limestone-200/50">© {new Date().getFullYear()} {t.footer.rights}</p>
+              <p className="mt-1 text-limestone-200/50">© 2026 {t.footer.rights}</p>
             </div>
           </div>
         </footer>
